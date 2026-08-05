@@ -1,0 +1,11 @@
+{
+  "name": "exemplo-00",
+  "version": "1.0.0",
+  "type": "module", 
+  "scripts": {
+    "start": "node --watch index.js"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0"
+  }
+}
